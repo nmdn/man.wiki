@@ -1,1 +1,1 @@
-[Click ](http://newyear2020.us/)
+https://github.com/nmdn/man/blob/master/a.jpg
