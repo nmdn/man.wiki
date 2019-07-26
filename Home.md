@@ -1,1 +1,1 @@
-[[https://github.com/nmdn/man/blob/master//a.jpg/|alt=http://newyear2020.us]]
+![(http://newyear2020.us/)](https://cutenicknamess.com/wp-content/uploads/2018/06/Hot-Names-For-Girlfriend-1.jpg)
